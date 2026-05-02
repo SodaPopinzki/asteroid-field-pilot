@@ -169,7 +169,8 @@ These aren't optional. They're what separates this from a tech demo.
 5. `git push -u origin codex/<short-feature-name>`
 6. `gh pr create --base main --head codex/<branch> --title "<title>"
    --body "<body with file list, summary, and screenshot description>"`
-7. STOP. Do NOT merge. The user merges manually after review.
+7. After opening a PR, continue only when the user explicitly asks for the
+   next git action.
 
 Branch naming examples used in this project:
 - codex/prompt-1-scaffold
@@ -221,4 +222,5 @@ If any gate fails, fix it before committing. Do not commit broken code.
 - Update AGENTS.md if a prompt explicitly changes scope or constants.
 - Verify in the in-app browser before committing.
 - Include a screenshot description in every PR body.
-- Open a PR and stop. Never merge.
+- Open a PR, then wait for explicit user direction before any follow-up git
+  action.
