@@ -1,0 +1,22 @@
+html,
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background: #06080d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+canvas {
+  display: block;
+  max-width: 95vw;
+  max-height: 95vh;
+  image-rendering: pixelated;
+  box-shadow: 0 0 40px rgba(255, 204, 85, 0.15);
+}
