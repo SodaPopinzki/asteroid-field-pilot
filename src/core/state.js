@@ -1,17 +1,16 @@
-// Global game state machine: title, play, and game over.
-// Implemented in later prompts.
-export const GAME_STATE = {
-  TITLE: 'TITLE',
-  PLAY: 'PLAY',
-  OVER: 'OVER',
+import { Ship } from '../entities/ship.js';
+
+export const PHASES = {
+  TITLE: 'title',
+  PLAY: 'play',
+  OVER: 'over',
 };
 
 export class GameState {
   constructor() {
-    this.mode = GAME_STATE.TITLE;
-  }
-
-  setMode(mode) {
-    this.mode = mode;
+    this.phase = PHASES.PLAY;
+    this.ship = new Ship();
+    this.asteroids = [];
+    this.now = 0;
   }
 }
